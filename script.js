@@ -8,8 +8,8 @@ let dpr = Math.min(window.devicePixelRatio || 1, 2);
 const settings = {
   cellSize: 3,
 
-  startText: "codepen",
-  hiddenText: "welcome to the beach, sand gets everywhere",
+  startText: "love(⁠ ⁠◜⁠‿⁠◝⁠ ⁠)⁠♡",
+  hiddenText: "I love you the most, babe.",
 
   releaseTestsPerFrame: 1500,
   releaseChance: 0.022,
